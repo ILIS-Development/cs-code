@@ -9,6 +9,10 @@
     <name>Main CS POM</name>
     <properties>
         <jdk.release>21</jdk.release>
+        <jakartaee.version>11.0.0</jakartaee.version>
+        <!-- XML binding and web service APIs: no longer part of the Jakarta EE 11 platform -->
+        <jakarta.xml.bind.version>4.0.2</jakarta.xml.bind.version>
+        <jakarta.xml.ws.version>4.0.2</jakarta.xml.ws.version>
         <mybatis.version>3.5.6</mybatis.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Test coverage details are obtained from Clover so use 
